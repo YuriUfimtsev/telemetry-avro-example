@@ -1,0 +1,22 @@
+@host = http://127.0.0.1:5188
+
+### Конфигурация процесса
+GET {{host}}/
+
+### Запись по схеме v1
+POST {{host}}/measurements/v1
+Content-Type: application/json
+
+{"sensorId":"T-17","value":21.5}
+
+### Совместимость v2 с зарегистрированной v1
+GET {{host}}/schemas/v2/compatibility
+
+### Обязательное поле без default
+GET {{host}}/schemas/bad/compatibility
+
+### Запись по схеме v2
+POST {{host}}/measurements/v2
+Content-Type: application/json
+
+{"sensorId":"T-17","value":22.0,"unit":"C"}

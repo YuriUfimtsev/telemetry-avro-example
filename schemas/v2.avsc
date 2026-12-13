@@ -1,0 +1,20 @@
+{
+  "type": "record",
+  "namespace": "Telemetry",
+  "name": "Measurement",
+  "fields": [
+    {
+      "name": "sensorId",
+      "type": "string"
+    },
+    {
+      "name": "value",
+      "type": "double"
+    },
+    {
+      "name": "unit",
+      "type": "string",
+      "default": "unknown"
+    }
+  ]
+}
